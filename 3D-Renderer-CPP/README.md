@@ -523,6 +523,7 @@ GIF-анимации ниже находятся в каталоге `savestage/
 Ниже — скриншот окна работающего Vulkan-приложения. Полная запись сохранена в MP4.
 
 [Открыть видеозапись Vulkan-демонстрации](savestage/vulcanstage.mp4)
+[Открыть видеозапись Vulkan-демонстрации](savestage/vulcan_savestage_screen.jpg)
 
 ---
 
